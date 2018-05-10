@@ -1,6 +1,6 @@
 Welcome to the BearInForest wiki!
 
-I wish to teach kids how to code, so started talking to children to find out what they liked. Surprise, surprise, kids like cartoons, and drawings. So, I spent about a week to make this short ten second, infinite loop cartoon. Not really the best written, as I didn't spend too much time on the visual. The functionality took some time to get it to where I wished it to be.
+I wished to teach kids how to code, so started talking to children to find out what they liked. Surprise, surprise, kids like cartoons, and drawings. So, I spent about a week to make this short ten second, infinite loop cartoon. Not really the best written, as I didn't spend too much time on the visual. The functionality took some time to get it to where I wished it to be.
 
 Let's go over all the animations:
 1. The bear is actually a series of animations: 
